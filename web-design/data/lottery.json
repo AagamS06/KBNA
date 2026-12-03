@@ -1,31 +1,27 @@
 {
   "verified": true,
-  "game": "Oz Lotto",
-  "drawNumber": 1711,
-  "drawDate": "2026-12-01",
+  "game": "Powerball",
+  "drawNumber": 1594,
+  "drawDate": "2026-12-03",
   "winningNumbers": [
-    39,
-    16,
-    26,
-    7,
-    32,
-    30,
-    27
+    8,
+    1,
+    2,
+    21,
+    5,
+    33,
+    10
   ],
-  "supplementary": [
-    22,
-    15,
-    24
-  ],
-  "powerball": null,
-  "jackpot": "Next draw — Weekday Windfall Wed, 2 Dec: $1 Million",
+  "supplementary": [],
+  "powerball": 15,
+  "jackpot": "Next draw — Weekday Windfall Fri, 4 Dec: $1 Million",
   "nextGame": "Weekday Windfall",
-  "nextDrawDate": "2026-12-02",
+  "nextDrawDate": "2026-12-04",
   "nextBadgeColour": "#583788",
-  "badgeColour": "#005000",
+  "badgeColour": "#3653A4",
   "logoSlot": "",
   "posterSlot": "",
   "ctaHref": "https://www.thelott.com/results",
-  "updated": "2026-12-02T19:32:11+11:00",
-  "_gateSydneyDate": "2026-12-02"
+  "updated": "2026-12-04T00:08:46+11:00",
+  "_gateSydneyDate": "2026-12-04"
 }
