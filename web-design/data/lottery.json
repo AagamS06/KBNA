@@ -1,29 +1,29 @@
 {
   "verified": true,
-  "game": "Weekday Windfall",
-  "drawNumber": 4790,
-  "drawDate": "2026-12-04",
+  "game": "Saturday Lotto",
+  "drawNumber": 4735,
+  "drawDate": "2026-12-05",
   "winningNumbers": [
-    17,
-    39,
-    16,
+    15,
+    27,
+    36,
     10,
-    7,
-    41
+    31,
+    8
   ],
   "supplementary": [
-    44,
-    29
+    7,
+    25
   ],
   "powerball": null,
-  "jackpot": "Next draw — Saturday Lotto Sat, 5 Dec: $6 Million",
-  "nextGame": "Saturday Lotto",
-  "nextDrawDate": "2026-12-05",
-  "nextBadgeColour": "#DC392D",
-  "badgeColour": "#583788",
+  "jackpot": "Next draw — Weekday Windfall Mon, 7 Dec: $1 Million",
+  "nextGame": "Weekday Windfall",
+  "nextDrawDate": "2026-12-07",
+  "nextBadgeColour": "#583788",
+  "badgeColour": "#DC392D",
   "logoSlot": "",
   "posterSlot": "",
   "ctaHref": "https://www.thelott.com/results",
-  "updated": "2026-12-05T06:37:48+11:00",
-  "_gateSydneyDate": "2026-12-05"
+  "updated": "2026-12-06T06:07:34+11:00",
+  "_gateSydneyDate": "2026-12-06"
 }
