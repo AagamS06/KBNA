@@ -1,29 +1,27 @@
 {
   "verified": true,
-  "game": "Weekday Windfall",
-  "drawNumber": 4801,
-  "drawDate": "2026-12-30",
+  "game": "Powerball",
+  "drawNumber": 1598,
+  "drawDate": "2026-12-31",
   "winningNumbers": [
-    15,
-    3,
-    28,
-    40,
-    24,
-    34
+    26,
+    32,
+    2,
+    14,
+    31,
+    21,
+    10
   ],
-  "supplementary": [
-    33,
-    35
-  ],
-  "powerball": null,
-  "jackpot": "Next draw — Powerball Thu, 31 Dec: $40 Million",
-  "nextGame": "Powerball",
-  "nextDrawDate": "2026-12-31",
-  "nextBadgeColour": "#3653A4",
-  "badgeColour": "#583788",
+  "supplementary": [],
+  "powerball": 11,
+  "jackpot": "Next draw — Weekday Windfall Fri, 1 Jan: $1 Million",
+  "nextGame": "Weekday Windfall",
+  "nextDrawDate": "2027-01-01",
+  "nextBadgeColour": "#583788",
+  "badgeColour": "#3653A4",
   "logoSlot": "",
   "posterSlot": "",
   "ctaHref": "https://www.thelott.com/results",
-  "updated": "2026-12-31T05:18:12+11:00",
-  "_gateSydneyDate": "2026-12-31"
+  "updated": "2027-01-01T05:27:51+11:00",
+  "_gateSydneyDate": "2027-01-01"
 }
